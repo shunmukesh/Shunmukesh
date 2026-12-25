@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Five focus areas: Web, API, Cloud, OS, Network">
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="30" font-weight="700" text-anchor="middle" fill="#e2e8f0">
+    <!-- Web -->
+    <rect x="20" y="20" width="176" height="200" rx="22" fill="#0f172a" stroke="#22d3ee" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(72 48) scale(3)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18"/>
+    </g>
+    <text x="108" y="190">WEB</text>
+
+    <!-- API -->
+    <rect x="216" y="20" width="176" height="200" rx="22" fill="#0f172a" stroke="#a78bfa" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(268 48) scale(3)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>
+    </g>
+    <text x="304" y="190">API</text>
+
+    <!-- Cloud -->
+    <rect x="412" y="20" width="176" height="200" rx="22" fill="#0f172a" stroke="#60a5fa" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(464 48) scale(3)" fill="none" stroke="#60a5fa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 18.5h10a4.2 4.2 0 0 0 .7-8.34A6 6 0 0 0 6.2 9.3 4.6 4.6 0 0 0 7 18.5z"/>
+    </g>
+    <text x="500" y="190">CLOUD</text>
+
+    <!-- OS -->
+    <rect x="608" y="20" width="176" height="200" rx="22" fill="#0f172a" stroke="#4ade80" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(660 48) scale(3)" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7 9.5l3 2.5-3 2.5M12.5 15h4.5"/>
+    </g>
+    <text x="696" y="190">OS</text>
+
+    <!-- Network -->
+    <rect x="804" y="20" width="176" height="200" rx="22" fill="#0f172a" stroke="#f472b6" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(856 48) scale(3)" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18.5" r="2.2"/><circle cx="19" cy="18.5" r="2.2"/>
+      <path d="M12 7.2v4.3M12 11.5l-5.5 5.3M12 11.5l5.5 5.3"/>
+    </g>
+    <text x="892" y="190" font-size="26">NETWORK</text>
+  </g>
+</svg>
